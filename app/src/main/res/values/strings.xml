@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PhishAI</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="scan_message">Scan Message</string>
+    <string name="history">History</string>
+    <string name="settings">Settings</string>
+    <string name="safe">Safe</string>
+    <string name="suspicious">Suspicious</string>
+    <string name="phishing">Phishing</string>
+    <string name="analyze">Analyze</string>
+    <string name="voice_command">Voice Command</string>
+</resources>
